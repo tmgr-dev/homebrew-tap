@@ -1,28 +1,28 @@
 class Tmgr < Formula
   desc "Command line tool for TMGR"
   homepage "https://tmgr.dev"
-  version "1.0.276"
+  version "1.0.278"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/tmgr-dev/frontend/releases/download/cli-v1.0.276/tmgr-1.0.276-aarch64-apple-darwin.tar.gz"
-      sha256 "0f2d47129d5cdcb0fd6492b4250ec0e712a91918cd82a25809734578ba44869a"
+      url "https://github.com/tmgr-dev/frontend/releases/download/cli-v1.0.278/tmgr-1.0.278-aarch64-apple-darwin.tar.gz"
+      sha256 "120aa164826c5f6564c6d9d5bebc019e4a65e1d8d88894a84bb36697a48cba4b"
     end
     on_intel do
-      url "https://github.com/tmgr-dev/frontend/releases/download/cli-v1.0.276/tmgr-1.0.276-x86_64-apple-darwin.tar.gz"
-      sha256 "dd9e672225abf5398c3c89655e9058ab561498cfb321e1a4a4fb0ff3d0a71113"
+      url "https://github.com/tmgr-dev/frontend/releases/download/cli-v1.0.278/tmgr-1.0.278-x86_64-apple-darwin.tar.gz"
+      sha256 "bdbfd1352c4e9705ede5760069ceed5bcdf0d778fe6c662da723fa6f9f227b53"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tmgr-dev/frontend/releases/download/cli-v1.0.276/tmgr-1.0.276-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "d9dac1592d4d1511bae26eb2cc86e845b9ced2a1e92c19fc79138ef4361b4498"
+      url "https://github.com/tmgr-dev/frontend/releases/download/cli-v1.0.278/tmgr-1.0.278-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "aa704f51a6301ddd6cf8703f311c3607db70d8474cf7216f4f901e40f9a2116e"
     end
     on_intel do
-      url "https://github.com/tmgr-dev/frontend/releases/download/cli-v1.0.276/tmgr-1.0.276-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "de06563f67f51a30970fb879347a06f590ac9aea2467cf656ee51f1968a5c1f0"
+      url "https://github.com/tmgr-dev/frontend/releases/download/cli-v1.0.278/tmgr-1.0.278-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7c7cfb38daa48fc39edcb786fba91d472751b07afdbd2e9fcf163e6d1a9d3026"
     end
   end
 
