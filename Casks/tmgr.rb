@@ -1,6 +1,6 @@
 cask "tmgr" do
-  version "0.9.365"
-  sha256 "886754b4fa3ff09c073bd74e0584774ae4c79a16dc632c93c6b9014b36b6a476"
+  version "0.9.366"
+  sha256 "61acbaeb9929ade8ae2173cb0f1d63e63e06211b91ed4b11be079dd5e77f7a1c"
 
   url "https://github.com/tmgr-dev/frontend/releases/download/desktop-v#{version}/TMGR_#{version}_aarch64.dmg"
   name "TMGR"
